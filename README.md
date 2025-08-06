@@ -24,6 +24,7 @@ Compile the LaTeX file to PDF:
 
 If you don't have any literature references, `pdflatex poster.tex` is enough.
 If you have `latexmk` installed, you can do it in one command using `latexmk -pdf poster.tex` or under Linux just execute the `compile` script.
+Other tex engines may not work correctly; for example tectonic (powered by XeTeX) does not render the colored boxes.
 
 ## Feedback
 If you encounter bugs or have a proposal to improve the template, please [create an issue](https://github.com/IMISE/imise-poster/issues/new).
